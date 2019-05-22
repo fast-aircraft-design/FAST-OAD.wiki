@@ -24,6 +24,27 @@ In a terminal, being at root of the project folder, run `python setup.py test`
 - In a terminal, being at root of the project folder, run `python setup.py docs`
 - HTML doc will be available at `./build/sphinx/html/index.html`
 
+#### Docstring
+class MyClass():
+    """Class example.
+        
+        Attributes
+        ----------
+        my_attribute: float
+                    The attribute of my class
+        
+        Example
+        -------
+        save parameters m and k:
+            >>> my_class = MyClass(my_attribute=5.0)
+            >>> print(my_class.my_attribute)
+            5.0
+        
+        Note
+        ----
+        This is a basic example of a docstring (to be discussed!).
+    
+    """
 
 The structure of this project has been initialized using PyScaffold, which makes the project ready for using [setuptools](https://pypi.org/project/setuptools) and other useful things.
 For more information on the configuration , please see the [PyScaffold PyPI page](https://pypi.org/project/PyScaffold).
