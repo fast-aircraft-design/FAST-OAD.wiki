@@ -25,7 +25,9 @@ In a terminal, being at root of the project folder, run `python setup.py test`
 - HTML doc will be available at `./build/sphinx/html/index.html`
 
 #### Docstring
+
 class MyClass():
+
     """Class example.
         
         Attributes
