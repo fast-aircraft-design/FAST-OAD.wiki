@@ -1,0 +1,20 @@
+A typical method signature and docstring should look like this:
+
+.. code-block :: python
+
+    # Note: Python3 type hints are used so no need to repeat types in docstring
+    def my_method(self, foo: float, bar: BarClass) -> AwesomeResult 
+        """
+        One-line summary of what the method does.
+
+        If needed, detailed multi-line summary of the method on several lines
+        should be here separated by one empty line above, and one empty line
+        below. Syntax of reStructuredText may be used here for a nice rendering
+        (reference linking, section headers, tables, equations...).
+
+        :param foo: description of foo goes here
+        :param bar: description of bar goes here
+        :returns: something good
+        :raises BadError: something bad happened
+        :raises LessBadError: something less bad happened
+        """
