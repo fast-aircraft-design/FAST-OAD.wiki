@@ -11,7 +11,7 @@ For **coding style**, [PEP8](https://www.python.org/dev/peps/pep-0008/) should b
 
 Usage of [type hints](https://docs.python.org/3/library/typing.html) is strongly advised.
 
-**Docstrings** should be formatted using [reStructuredText](http://docutils.sourceforge.net/rst.html), as recommended in [PEP287](https://www.python.org/dev/peps/pep-0287/).
+**Docstrings** should be formatted using [reStructuredText](http://docutils.sourceforge.net/rst.html), as recommended in [PEP287](https://www.python.org/dev/peps/pep-0287/). A basic example is proposed [[here|docstring-example]].
 
 ### Tests and coverage
 Used testing framework is [pytest](https://docs.pytest.org/en/latest/). Running test and building coverage report is described [[here|development-environment]]).
