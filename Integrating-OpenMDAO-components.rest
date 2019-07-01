@@ -1,0 +1,23 @@
+**This page is a draft about the way to integrate OpenMDAO components into FAST**
+
+Writing the component
+---------------------
+The component can be written as any OpenMDAO component.
+
+2 conventions should be respected:
+ - Default values of variables should be set to ``numpy.nan``, ``math.nan`` or ``float('nan')``. This will allow the process to issue an error if the input depends on nothing. Any input that has a "real" default value will trigger only a log warning if it is connected to nothing.
+ - Inputs and outputs should be expected to be used through the promotion mechanism, hence should be named using the convention of FAST datamodel (will be defined precisely later). Of course, internal inputs and outputs of an OpenMDAO group are not required to follow this convention.
+
+Testing the component
+---------------------
+The new OpenMDAO component is expected to be tested independently so its behaviour is correctly checked.
+A simple utility function is provided ( `tests.testing_utilities import run_system() <https://github.com/fast-aircraft-design/FAST-OAD/blob/175ac97e77b862aeadfeedef7834a60438dd16c3/tests/testing_utilities.py#L43>`_ ) that allow to run the component with a dedicated ``IndepVarComp()`` instance, that with supply the needed input values.
+
+Registering the component
+---------------------
+To have the component usable in FAST, it should be registered. For example, assuming the class ``MyComponent`` is an OpenMDAO component or group, following line should be written (in the same Python module or in neighbour one):
+
+```Python
+ OpenMDAOSystemFactory.register_system(MyComponent(), {'Name':'qualified.name.my.component', 'Discipline': 'aerodynamics', 'Fi-Level': 0})
+```
+The dictionary that is provided in the register process will be used for retrieving the component. Its structure will be defined in a future step.
