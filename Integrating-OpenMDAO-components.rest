@@ -11,7 +11,7 @@ The component can be written as any OpenMDAO component.
 Testing the component
 ---------------------
 The new OpenMDAO component is expected to be tested independently so its behaviour is correctly checked.
-A simple utility function is provided ( `tests.testing_utilities import run_system() <https://github.com/fast-aircraft-design/FAST-OAD/blob/175ac97e77b862aeadfeedef7834a60438dd16c3/tests/testing_utilities.py#L43>`_ ) that allow to run the component with a dedicated ``IndepVarComp()`` instance, that with supply the needed input values.
+A simple utility function is provided ( `tests.testing_utilities import run_system <https://github.com/fast-aircraft-design/FAST-OAD/blob/175ac97e77b862aeadfeedef7834a60438dd16c3/tests/testing_utilities.py#L43>`_ ) that allow to run the component with a dedicated ``IndepVarComp()`` instance, that with supply the needed input values.
 
 Registering the component
 ---------------------
