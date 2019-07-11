@@ -4,9 +4,10 @@ Writing the component
 ---------------------
 The component can be written as any OpenMDAO component.
 
-2 conventions should be respected:
+Following conventions should be respected:
  - Default values of variables should be set to ``numpy.nan``, ``math.nan`` or ``float('nan')``. This will allow the process to issue an error if the input depends on nothing. Any input that has a "real" default value will trigger only a log warning if it is connected to nothing.
  - Inputs and outputs should be expected to be used through the promotion mechanism, hence should be named using the convention of FAST datamodel (will be defined precisely later). Of course, internal inputs and outputs of an OpenMDAO group are not required to follow this convention.
+ - Expected units must always be specified for dimensioned variables. Specified units should be the "natural" units of the component. Any unit conversion should be delegated to OpenMDAO. For instance, any component that will use angles in radians should put ``rad`` as units instead of doing the conversion from a value in degrees. It will still be possible to feed the overall OpenMDAO process with a value in degrees.
 
 Testing the component
 ---------------------
