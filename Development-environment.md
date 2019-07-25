@@ -1,26 +1,36 @@
 Here are important information for any contributor to the project
 
+***
 ### Setting up your development environment:
 - Have a [Python 3.7](https://www.python.org/downloads/) (or later) installation ready.
 - [Clone](https://help.github.com/en/articles/cloning-a-repository) the Github repository
 - Install a [Python virtual environment](https://docs.python.org/3/library/venv.html) (some IDEs like [PyCharm CE](https://www.jetbrains.com/pycharm/download/) make this step [very straight-forward](https://www.jetbrains.com/help/pycharm/creating-virtual-environment.html))
 - In a terminal, being at root of the project folder, run `python setup.py develop`. This will install all the needed dependencies and makes things ready for all other tasks.
 
+***
 ### Project structure
 At root of the project folder:
 - project configuration is in `./setup.cfg` (including dependencies)
 - sources are in `./src/`
 - tests are in `./tests/`
 
+***
 ### Running tests
 In a terminal, being at root of the project folder, run `python setup.py test`
 - It will run all tests and provide results and a code coverage summary
 - Detailed coverage report will be available at `./htmlcov/index.html`
 
-***Side note**: [`pytest`](https://docs.pytest.org/en/latest/) is used as test framework. As it is not a dependency of the project, it will not be installed in your environment, but the `python setup.py test` will make it available for tests anyway. Therefore, having `import pytest` in some test modules will be shown as an error in some IDE, without preventing tests from actually runnning. You may make your IDE happy again by manually doing `pip install pytest`. Please DO NOT add `pytest` as dependency in `setup.cfg`*
+#### Debug mode
+Using coverage report prevents debugger to work correctly. It will stop to no break point.
 
+If debug mode is needed, coverage report can be deactivated when running tests with `python setup.py test --addopts --no-cov` (combined with your usual way to launch debug mode)
+
+
+***Side note**: [`pytest`](https://docs.pytest.org/en/latest/) is used as test framework. As it is not a dependency of the project, it will not be installed in your environment, but the `python setup.py test` will make it available for tests anyway. Therefore, having `import pytest` in some test modules will be shown as an error in some IDE, though it will not prevent tests from actually runnning. You may make your IDE happy again by manually doing `pip install pytest`. Please DO NOT add `pytest` as dependency in `setup.cfg`*
+
+***
 ### Building documentation
-- At first time, do `pip install sphinx`
+- At first time, do `pip install sphinx` (*same here, DO NOT add `sphinx` as dependency in `setup.cfg`*)
 - In a terminal, being at root of the project folder, run `python setup.py docs`
 - HTML doc will be available at `./build/sphinx/html/index.html`
 
