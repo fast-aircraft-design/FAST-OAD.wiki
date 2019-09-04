@@ -2,10 +2,11 @@ Here are important information for any contributor to the project
 
 ***
 ### Setting up your development environment:
-- Have a [Python 3.7](https://www.python.org/downloads/) (or later) installation ready.
+- Have a [Python 3.7](https://www.python.org/downloads/) (or later) installation ready, with the latest version of pipenv install (`pip install --upgrade pipenv`)
 - [Clone](https://help.github.com/en/articles/cloning-a-repository) the Github repository
-- Install a [Python virtual environment](https://docs.python.org/3/library/venv.html) (some IDEs like [PyCharm CE](https://www.jetbrains.com/pycharm/download/) make this step [very straight-forward](https://www.jetbrains.com/help/pycharm/creating-virtual-environment.html))
-- In a terminal, being at root of the project folder, run `python setup.py develop`. This will install all the needed dependencies and makes things ready for all other tasks.
+- Being at root of the project folder, do `pipenv install --dev` to install all required packages
+
+*Note: When using [PyCharm CE](https://www.jetbrains.com/pycharm/download/), provided you have done [some settings](https://www.jetbrains.com/help/pycharm/pipenv.html), the IDE will create the pipenv environment when first opening the project after cloning, and will propose to install required packages at first opening of a Python file.
 
 ***
 ### Project structure
@@ -25,15 +26,13 @@ Using coverage report prevents debugger to work correctly. It will stop to no br
 
 If debug mode is needed, coverage report can be deactivated when running tests with `python setup.py test --addopts --no-cov` (combined with your usual way to launch debug mode)
 
-
-***Side note**: [`pytest`](https://docs.pytest.org/en/latest/) is used as test framework. As it is not a dependency of the project, it will not be installed in your environment, but the `python setup.py test` will make it available for tests anyway. Therefore, having `import pytest` in some test modules will be shown as an error in some IDE, though it will not prevent tests from actually runnning. You may make your IDE happy again by manually doing `pip install pytest`. Please DO NOT add `pytest` as dependency in `setup.cfg`*
-
 ***
 ### Building documentation
-- At first time, do `pip install sphinx` (*same here, DO NOT add `sphinx` as dependency in `setup.cfg`*)
 - In a terminal, being at root of the project folder, run `python setup.py docs`
 - HTML doc will be available at `./build/sphinx/html/index.html`
 
 ### For more info
-The structure of this project has been initialized using PyScaffold, which makes the project ready for using [setuptools](https://pypi.org/project/setuptools) and other useful things.
+The structure of this project has been initialized using PyScaffold, which makes the project ready for using [`setuptools`](https://pypi.org/project/setuptools) and other useful things.
 For more information on the configuration , please see the [PyScaffold PyPI page](https://pypi.org/project/PyScaffold).
+
+Usage of [`pipenv`](https://docs.pipenv.org/en/latest/) as been added on top of `setuptools`. Reasons for that are well explained [here](https://realpython.com/pipenv-guide/#is-pipenv-worth-checking-out).
