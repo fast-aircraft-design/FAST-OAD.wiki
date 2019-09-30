@@ -16,7 +16,7 @@ A simple utility function is provided ( `from tests.testing_utilities import run
 
 Registering the component
 ---------------------
-To have the component usable in FAST, it should be registered. For example, assuming the class ``MyComponent`` is an OpenMDAO component or group, following line should be written (in the same Python module or in neighbour one):
+To have the component usable in FAST, it should be registered. For example, assuming the class ``MyComponent`` is an OpenMDAO component or group, following line should be written (in the same Python module or in a neighbour one):
 
 ```Python
  OpenMDAOSystemFactory.register_system(system_class=MyComponent,
