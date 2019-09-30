@@ -19,6 +19,11 @@ Registering the component
 To have the component usable in FAST, it should be registered. For example, assuming the class ``MyComponent`` is an OpenMDAO component or group, following line should be written (in the same Python module or in neighbour one):
 
 ```Python
- OpenMDAOSystemFactory.register_system(MyComponent(), {'Name':'qualified.name.my.component', 'Discipline': 'aerodynamics', 'Fi-Level': 0})
+ OpenMDAOSystemFactory.register_system(system_class=MyComponent,
+                                       identifier='qualified.identifier',
+                                       properties={'Discipline': 'aerodynamics', 'Fi-Level': 0}
+                                       )
 ```
-The dictionary that is provided in the register process will be used for retrieving the component. Its structure will be defined in a future step.
+**Please pay attention to the fast that the method expects a class, not an instance (hence no parenthesis "()" after the class name)**
+
+After registering, the component will be available by its identifier, or by looking for a combination of properties (exact property definition will be defined in a future step).
