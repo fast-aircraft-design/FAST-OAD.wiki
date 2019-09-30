@@ -11,7 +11,7 @@ For **coding style**, [PEP8](https://www.python.org/dev/peps/pep-0008/) should b
 
 Usage of [type hints](https://docs.python.org/3/library/typing.html) is strongly advised.
 
-**Docstrings** should be formatted using [reStructuredText](http://docutils.sourceforge.net/rst.html), as recommended in [PEP287](https://www.python.org/dev/peps/pep-0287/). Nice examples are provided in the [Sphinx RTD tutorial](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html).
+**Docstrings** should be formatted using [reStructuredText](http://docutils.sourceforge.net/rst.html), as recommended in [PEP287](https://www.python.org/dev/peps/pep-0287/). Nice examples are provided in the [Sphinx RTD tutorial](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html). References should be cited as described [[here|how-to-cite]].
 
 ### Tests and coverage
 Used testing framework is [pytest](https://docs.pytest.org/en/latest/). Running test and building coverage report is described [[here|development-environment]]).
