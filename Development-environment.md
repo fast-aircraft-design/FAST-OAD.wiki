@@ -24,7 +24,12 @@ In a terminal, being at root of the project folder, run `python setup.py test`
 #### Debug mode
 Using coverage report prevents debugger to work correctly. It will stop to no break point.
 
-If debug mode is needed, coverage report can be deactivated when running tests with `python setup.py test --addopts --no-cov` (combined with your usual way to launch debug mode)
+If debug mode is needed, coverage report can be deactivated using pytest option `--no-cov`, meaning tests should be run using `python setup.py test --addopts --no-cov` (combined with your usual way to launch debug mode)
+***
+### Testing command line scripts
+Scripts can be made available by running `python setup.py install_scripts`.
+
+The created command line executables are listed in `setup.cfg`, section `[options.entry_points]`
 
 ***
 ### Building documentation
