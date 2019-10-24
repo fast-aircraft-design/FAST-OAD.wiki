@@ -26,6 +26,6 @@ To have the component usable in FAST, it should be registered. For example, assu
                                        properties={'Discipline': 'aerodynamics', 'Fi-Level': 0}
                                        )
 ```
-**Please pay attention to the fast that the method expects a class, not an instance (hence no parenthesis "()" after the class name)**
+**Please pay attention to the fact that the method expects a class, not an instance (hence no parenthesis "()" after the class name)**
 
 After registering, the component will be available by its identifier, or by looking for a combination of properties (exact property definition will be defined in a future step).
