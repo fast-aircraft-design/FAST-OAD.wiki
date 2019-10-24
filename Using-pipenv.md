@@ -21,6 +21,6 @@ Please keep in mind that no install will be done unless step 1 is run again.
 
 **Additional information**: 
 - packages can be added without modifying versions of existing packages with `pipenv lock --keep-outdated`*
-- on the other side, lock generation with new versions and subsequent install can be done in one step with `pipenv update`
+- on the other side, lock generation with new versions and subsequent install can be done in one step with `pipenv update` (with `--dev` or not)
 
 
