@@ -1,4 +1,5 @@
-This page provides the basic usage of pipenv for this project (assuming pipenv is already installed through pip)
+This page provides the basic usage of pipenv for this project (assuming pipenv is already installed through pip). For more info on pipenv, run `pipenv --help` or go visit the [official site](https://pipenv.kennethreitz.org/en/latest/).
+
 ***
 ### 1. Installing project dependencies ####
 
