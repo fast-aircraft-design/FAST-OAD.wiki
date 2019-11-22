@@ -3,9 +3,9 @@ This page provides the basic usage of pipenv for this project (assuming pipenv i
 ***
 ### 1. Installing project dependencies ####
 
-- **prod**: `pipenv install` : will install packages that are required for running the application
+- **prod**: `pipenv sync` : will install packages that are required for running the application
 
-- **dev**: `pipenv install --dev` : will install above packages + packages needed in development process (for testing, generating doc, ...)
+- **dev**: `pipenv sync--dev` : will install above packages + packages needed in development process (for testing, generating doc, ...)
 
 ***Note**: both commands install packages using information from `Pipfile.lock` (package list + version numbers)*
 
