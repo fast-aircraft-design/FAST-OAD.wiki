@@ -5,7 +5,7 @@ This page provides the basic usage of pipenv for this project (assuming pipenv i
 
 - **prod**: `pipenv sync` : will install packages that are required for running the application
 
-- **dev**: `pipenv sync--dev` : will install above packages + packages needed in development process (for testing, generating doc, ...)
+- **dev**: `pipenv sync --dev` : will install above packages + packages needed in development process (for testing, generating doc, ...)
 
 ***Note**: both commands install packages using information from `Pipfile.lock` (package list + version numbers)*
 
@@ -18,10 +18,10 @@ This page provides the basic usage of pipenv for this project (assuming pipenv i
 
 After both step, `Pipfile.lock` must be updated with `pipenv lock`. This operation will rewrite `Pipfile.lock`, with latest versions available, on the basis of the two above mentioned file.
 
-Please keep in mind that no install will be done unless step 1 is run again.
+Please keep in mind that **no install will be done unless step 1 is run again**.
 
 **Additional information**: 
 - packages can be added without modifying versions of existing packages with `pipenv lock --keep-outdated`*
-- on the other side, lock generation with new versions and subsequent install can be done in one step with `pipenv update` (with `--dev` or not)
+- on the other side, **the lock operation with new versions and subsequent install can be done in one step with `pipenv update`** (with `--dev` or not)
 
 
