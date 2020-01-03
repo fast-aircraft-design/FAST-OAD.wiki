@@ -14,4 +14,4 @@ OR
 
 Simply run:
 
-    `pip install git+https://github.com/fast-aircraft-design/FAST-OAD`
+`pip install git+https://github.com/fast-aircraft-design/FAST-OAD`
