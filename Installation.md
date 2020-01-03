@@ -10,3 +10,8 @@ To install locally *fastoad* you must:
     
     `pip install .`
 
+OR
+
+Simply run:
+
+    `pip install git+https://github.com/fast-aircraft-design/FAST-OAD`
