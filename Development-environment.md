@@ -6,7 +6,9 @@ Here are important information for any contributor to the project
 - [Clone](https://help.github.com/en/articles/cloning-a-repository) the Github repository
 - Being at root of the project folder, do `pipenv sync --dev` to create a virtual environment and install all required packages (some more info on pipenv is available [[here|using-pipenv]])
 
-*Note: If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/), provided you have done [some settings](https://www.jetbrains.com/help/pycharm/pipenv.html), the IDE will create the pipenv environment when first opening the project after cloning, and will propose to install required packages at first opening of a Python file.
+*Note 1: If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/), provided you have done [some settings](https://www.jetbrains.com/help/pycharm/pipenv.html), the IDE will create the pipenv environment when first opening the project after cloning, and will propose to install required packages at first opening of a Python file.
+
+*Note 2: If you are using Linux, you will need to run `pipenv update --dev` to solve potential dependency issues.
 
 ***
 ### Project structure
