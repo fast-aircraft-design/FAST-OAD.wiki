@@ -6,6 +6,7 @@ For more info on Poetry, have a look at the [official site](https://python-poetr
 Simply follow instructions of the [official doc](https://python-poetry.org/docs/#installation).
 If you have problem with the main method, the pipx method listed in alternatives should be preferred over pip to avoid unwanted dependencies in your Python environment.
 
+*Note: If you installed poetry using the Windows Powershell and are using PyCharm, you will need to restart PyCharm (not only the Terminal) to have the `poetry` available in the PyCharm Terminal.*
 
 ### 2. Installing project dependencies ####
 
