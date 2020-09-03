@@ -1,0 +1,27 @@
+This pages describes how to do a new release of FAST-OAD.
+
+Once master branch is in a state that needs to be release, following steps should be done:
+
+1. Decide the version number. It should follow the [Semantic Versioning Specification](https://semver.org), e.g. `0.4.1-beta`, `0.5.0-alpha.2`, `1.12.5`, ...  
+This version number will be noted `XXX` from now on
+
+1. Create a branch `release-vXXX`
+
+1. Add a commit where `CHANGELOG.rst` is updated (just keep the same formatting as the one already used). Other minor changes may be applied (e.g. fixing typo in comments or in sphinx doc), but significant changes, especially modifications in the code, have to be put in dedicated branches and should not be in the release process.  
+An exception can apply for hot fixes. To speed up the process, the hot fix branch may be used for the release (but don't forget to update the `CHANGELOG.rst`).
+
+1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number and choose `release-vXXX` as the target. In Description, put at least what you wrote in the change log.  
+**Very Important**: Use **Save Draft**, not *Publish release*.
+
+1. Create a pull request for your branch, with a link to the draft release page.
+
+1. Once the pull request has been approved (possibly after some amendments), do the release **in this order**:
+
+   1. In the draft release page, click on *Publish release*. It will **immediately** trigger the build process that will send the release to PyPI repository. 
+
+   1. Merge the pull request. Merging will delete the target branch. This is why it should be done after publishing the release.
+
+
+**Note**: *Once published, a release is associated to a Git tag (and therefore to a specific commit). But when a release is just a draft, it is associated to the target branch, with no tag created. Therefore, if modifications are applied after the pull request has been reviewed, the draft release is automatically updated because it follows the branch.*
+
+
