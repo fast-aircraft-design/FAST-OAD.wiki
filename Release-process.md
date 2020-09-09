@@ -10,7 +10,7 @@ This version number will be noted `XXX` from now on.
 1. Add a commit where `CHANGELOG.rst` is updated (just keep the same formatting as the one already used). Other minor changes may be applied (e.g. fixing typo in comments or in sphinx doc), but significant changes, especially modifications in the code, have to be put in dedicated branches and should not be in the release process.  
 An exception can apply for hot fixes. To speed up the process, the hot fix branch may be used for the release (but don't forget to update the `CHANGELOG.rst`).
 
-1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number (Tag version) and choose `release-vXXX` as the target. In Description, put at least what you wrote in the change log.  
+1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number (Tag version) and choose `release-vXXX` as the target. Use `vXXX` as the release title. In Description, put at least what you wrote in the change log.  
 **Very Important**: Click on **Save Draft**, not on *Publish release*.
 
 1. Create a pull request for your branch, with a link to the draft release page.
