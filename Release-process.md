@@ -13,7 +13,9 @@ An exception can apply for hot fixes. To speed up the process, the hot fix branc
 1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number (**Tag version**) and choose `release-vXXX` as the target. Use `vXXX` as the **Release title**. In Description, put at least what you wrote in the change log.  
 **Very Important**: Click on **Save Draft**, not on *Publish release*.
 
-1. Create a pull request for your branch, with a link to the draft release page.
+1. Create a pull request for your branch:
+   1. Title: "Release x.x.x"
+   1. Description: link to the draft release page (no need to add change notes)
 
 1. Once the pull request has been approved (possibly after some amendments), do the release **in this order**:
 
