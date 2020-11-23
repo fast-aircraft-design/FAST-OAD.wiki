@@ -2,11 +2,12 @@ Here are important information for any contributor to the project
 
 ***
 ### Setting up your development environment:
-- Have a [Python 3.7](https://www.python.org/downloads/) (or later) installation ready, with the latest version of pipenv install (`pip install --upgrade pipenv`)
+- Have a [Python 3.7](https://www.python.org/downloads/)
+- Install the dependency and package management tool [Poetry](https://python-poetry.org/docs/) and/or have a look at our [[dedicated wiki page|Installing-and-using-Poetry]]
 - [Clone](https://help.github.com/en/articles/cloning-a-repository) the Github repository
-- Being at root of the project folder, do `pipenv update --dev` to create a virtual environment and install all required packages (some more info on pipenv is available [[here|using-pipenv]])
+- Being at root of the project folder, do `poetry install` to create a virtual environment* and install all required packages
 
-*Note 1: If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/), provided you have done [some settings](https://www.jetbrains.com/help/pycharm/pipenv.html), the IDE will create the pipenv environment when first opening the project after cloning, and will propose to install required packages at first opening of a Python file. You might need to update the PipFile.lock file and install potential new dependencies (due to your OS for example) using `pipenv update --dev` after PyCharm has created the virtual environment.
+*Note 1: In the default configuration, Poetry will create the virtual environment in the folder `user_profile/.cache/pypoetry/virtualenvs`. If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/) do not forget to add this virtual environment as your Project Interpreter (Existing environment) **AND** for your Run Configurations (e.g. tests).
 
 ***
 ### Project structure
