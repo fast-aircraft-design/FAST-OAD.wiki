@@ -36,9 +36,3 @@ The created command line executables are listed in `setup.cfg`, section `[option
 ### Building documentation
 - In a terminal, being at root of the project folder, run `python setup.py docs`
 - HTML doc will be available at `./build/sphinx/html/index.html`
-
-### For more info
-The structure of this project has been initialized using PyScaffold, which makes the project ready for using [`setuptools`](https://pypi.org/project/setuptools) and other useful things.
-For more information on the configuration , please see the [PyScaffold PyPI page](https://pypi.org/project/PyScaffold).
-
-Usage of [`pipenv`](https://docs.pipenv.org/en/latest/) as been added on top of `setuptools`. Reasons for that are well explained [here](https://realpython.com/pipenv-guide/#is-pipenv-worth-checking-out).
