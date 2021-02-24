@@ -1,9 +1,5 @@
 This page aims at highlighting the main good practices that should be applied to this project.
 
-## Git workflow
-[Github flow](https://guides.github.com/introduction/flow/) applies. Simply speaking, each new development should be made in a new branch, that will be merged in master when it is functional.
-
-**The master branch should always be in a functional, bug-free, state.**
 
 ## Code
 ### Python coding rules
@@ -17,5 +13,32 @@ Usage of [type hints](https://docs.python.org/3/library/typing.html) is strongly
 ### Tests and coverage
 Used testing framework is [pytest](https://docs.pytest.org/en/latest/). Running tests and building coverage report is described [[here|development-environment]].
 
+Though the coverage status can be checked locally, it is also available in [Codecov](https://app.codecov.io/gh/fast-aircraft-design/FAST-OAD).
 
 About needed code coverage, here is some [good insight](https://www.artima.com/forums/flat.jsp?forum=106&thread=204677), but 80% is a good start 😉 
+
+## Online reports
+As stated above, we use Codecov](https://app.codecov.io/gh/fast-aircraft-design/FAST-OAD) and [Codacy](https://app.codacy.com/gh/fast-aircraft-design/FAST-OAD/dashboard) to analyze test coverage and code quality.
+
+### Test coverage
+[Codecov](https://app.codecov.io/gh/fast-aircraft-design/FAST-OAD) provides the coverage report for each pushed branch
+
+### Code quality
+[Codacy](https://app.codacy.com/gh/fast-aircraft-design/FAST-OAD/dashboard) does not check branches, unless explicitly asked. In that case, each commit will be analyzed separately. But when a pull request is created, Codacy analyzes the impact of the whole branch, which is easier to deal with. Therefore, a good way to have Codacy report is by creating a draft pull request. This can be done even before a branch is considered finished. The only drawback is that GitHub sends notifications about any pushed change in a pull request, draft or not, but it is acceptable. 
+
+*As any linting tool, Codacy can be sometime be wrong. In that case, the developer should simply ignore the advice. If the reviewer agrees, he will tell Codacy to ignore the corresponding problem.*
+
+
+## Git workflow
+[Github flow](https://guides.github.com/introduction/flow/) applies. Simply speaking, each new development should be made in a new branch, that will be merged in master when it is functional.
+
+**The `master` branch should always be in a functional state.**
+
+In a detailed way, the steps for developing a new feature should be:
+1. The developer creates a new branch with a meaningful name.
+2. The developer commits the needed modifications, and pushes them regularly on the server.
+3. The developer creates a **draft** pull request, at the end of the development, or before.
+4. The developer checks reports for test coverage and code quality, and amends code if needed.
+5. The developer declares the pull request "ready fo review".
+6. The reviewer(s) provide(s) feedback. If changes are required, steps 2, 4, 5, and 6 happen again.
+7. Once the pull request is approved, it is merged in `master` branch.
