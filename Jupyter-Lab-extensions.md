@@ -4,4 +4,4 @@ Installing extensions requires to have node.js installed see [JupyterLab Documen
 From your terminal run:
 - `jupyter labextension install @jupyter-widgets/jupyterlab-manager`
 - `jupyter labextension install ipysheet`
-- `jupyter labextension install jupyterlab-plotly@4.11.0`
+- `jupyter labextension install jupyterlab-plotly`
