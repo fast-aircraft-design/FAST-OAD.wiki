@@ -14,8 +14,8 @@ Here are important information for any contributor to the project:
 ### Project structure
 At root of the project folder:
 - project configuration is in `./setup.cfg` (including dependencies)
-- sources are in `./src/`
-- tests are in `./tests/`
+- sources are in `./src/`, with unit tests
+- other tests are in `./tests/`
 
 ***
 ### Running tests
