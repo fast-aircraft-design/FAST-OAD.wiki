@@ -40,5 +40,5 @@ The created command line executables are listed in the `pyproject.toml`, section
 
 ***
 ### Building documentation
-- In a terminal, being at root of the project folder, run `python setup.py docs`
+- In a terminal, being in `docs`folder, run `make html`
 - HTML doc will be available at `./build/sphinx/html/index.html`
