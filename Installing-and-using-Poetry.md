@@ -31,6 +31,3 @@ These commands modify the `pyproject.toml` file and update the `poetry.lock` fil
 
 
 After completion, run the tests, and if all is OK, you can commit the `pyproject.toml` and `poetry.lock` files.
-
-#### *Important note: we have not yet moved to Poetry for the packaging phase, so during this transition phase, non-dev dependencies should still be listed in `setup.cfg`file*
-
