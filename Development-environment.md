@@ -42,3 +42,6 @@ The created command line executables are listed in the `pyproject.toml`, section
 ### Building documentation
 - In a terminal, being in `docs` folder, run `make html`
 - HTML doc will be available at `./build/sphinx/html/index.html`
+
+##### Using PyCharm
+Doc can also be built using the run configuration "sphinx html doc build".
