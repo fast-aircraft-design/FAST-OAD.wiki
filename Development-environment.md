@@ -13,7 +13,7 @@ Here are important information for any contributor to the project:
 ***
 ### Project structure
 At root of the project folder:
-- project configuration is in `./setup.cfg` (including dependencies)
+- project configuration is in `./pyproject.toml` (including dependencies)
 - sources are in `./src/`, with unit tests
 - other tests are in `./tests/`
 
