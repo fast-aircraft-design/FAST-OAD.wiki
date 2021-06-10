@@ -1,4 +1,4 @@
-Here are important information for any contributor to the project
+Here are important information for any contributor to the project:
 
 ***
 ### Setting up your development environment:
