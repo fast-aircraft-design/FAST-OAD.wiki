@@ -5,7 +5,7 @@ Here are important information for any contributor to the project
 - Have a [Python 3.7](https://www.python.org/downloads/)
 - Install the dependency and package management tool [Poetry](https://python-poetry.org/docs/) and/or have a look at our [[dedicated wiki page|Installing-and-using-Poetry]]
 - [Clone](https://help.github.com/en/articles/cloning-a-repository) the Github repository
-- Being at root of the project folder, do `poetry install` to create a virtual environment* and install all required packages
+- Being at root of the project folder, do `poetry install --dev` to create a virtual environment* and install all required packages
 
 *Note 1: In the default configuration, Poetry will create the virtual environment in the folder `user_profile/.cache/pypoetry/virtualenvs`. If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/) do not forget to add this virtual environment as your Project Interpreter (Existing environment) **AND** for your Run Configurations (e.g. tests).
 
