@@ -2,7 +2,7 @@ Here are important information for any contributor to the project:
 
 ***
 ### Setting up your development environment:
-- Have a [Python 3.7](https://www.python.org/downloads/)
+- Install [Python 3.7](https://www.python.org/downloads/) or higher
 - Install the dependency and package management tool [Poetry](https://python-poetry.org/docs/) and/or have a look at our [[dedicated wiki page|Installing-and-using-Poetry]]
 - [Clone](https://help.github.com/en/articles/cloning-a-repository) the Github repository
 - Being at root of the project folder, do `poetry install` to create a virtual environment* and install all required packages
