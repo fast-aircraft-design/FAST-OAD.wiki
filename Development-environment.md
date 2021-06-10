@@ -8,7 +8,7 @@ Here are important information for any contributor to the project
 - Being at root of the project folder, do `poetry install` to create a virtual environment* and install all required packages
 - Install [pre-commit](https://pre-commit.com) hooks with `pre-commit install`
 
-*Note 1: In the default configuration, Poetry will create the virtual environment in the folder `user_profile/.cache/pypoetry/virtualenvs`. If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/) do not forget to add this virtual environment as your Project Interpreter (Existing environment) **AND** for your Run Configurations (e.g. tests).
+> Note: In the default configuration, Poetry will create the virtual environment in the folder `user_profile/.cache/pypoetry/virtualenvs`. If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/) do not forget to add this virtual environment as your Project Interpreter (Existing environment) **AND** for your Run Configurations (e.g. tests).
 
 ***
 ### Project structure
@@ -27,10 +27,12 @@ In a terminal, being at root of the project folder, run `python setup.py test`
 Using coverage report prevents debugger to work correctly. It will stop to no break point.
 
 If debug mode is needed, coverage report can be deactivated using pytest option `--no-cov`, meaning tests should be run using `python setup.py test --addopts --no-cov` (combined with your usual way to launch debug mode)
+
+
+#### Using PyCharm
+The folder `.PyCharmRunConfs` contains run configurations that PyCharm should automatically detect. This will allow to run tests from the "Run" menu.
+
 ***
-
-
-
 ### Testing command line scripts
 Scripts are made available as soon as `poetry install` has been run.
 
