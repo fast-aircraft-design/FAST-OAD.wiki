@@ -6,6 +6,7 @@ Here are important information for any contributor to the project
 - Install the dependency and package management tool [Poetry](https://python-poetry.org/docs/) and/or have a look at our [[dedicated wiki page|Installing-and-using-Poetry]]
 - [Clone](https://help.github.com/en/articles/cloning-a-repository) the Github repository
 - Being at root of the project folder, do `poetry install` to create a virtual environment* and install all required packages
+- Install [pre-commit](https://pre-commit.com) hooks with `pre-commit install`
 
 *Note 1: In the default configuration, Poetry will create the virtual environment in the folder `user_profile/.cache/pypoetry/virtualenvs`. If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/) do not forget to add this virtual environment as your Project Interpreter (Existing environment) **AND** for your Run Configurations (e.g. tests).
 
@@ -27,10 +28,13 @@ Using coverage report prevents debugger to work correctly. It will stop to no br
 
 If debug mode is needed, coverage report can be deactivated using pytest option `--no-cov`, meaning tests should be run using `python setup.py test --addopts --no-cov` (combined with your usual way to launch debug mode)
 ***
-### Testing command line scripts
-Scripts can be made available by running `python setup.py install_scripts`.
 
-The created command line executables are listed in `setup.cfg`, section `[options.entry_points]`
+
+
+### Testing command line scripts
+Scripts are made available as soon as `poetry install` has been run.
+
+The created command line executables are listed in the `pyproject.toml`, section `[tool.poetry.scripts]`
 
 ***
 ### Building documentation
