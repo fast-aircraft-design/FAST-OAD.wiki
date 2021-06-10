@@ -8,7 +8,7 @@ Here are important information for any contributor to the project:
 1. Being at root of the project folder, do `poetry install` to create a virtual environment (see note 1 below) and install all required packages
 1. Install [pre-commit](https://pre-commit.com) hooks with `pre-commit install`
 
-> Note 1: In the default configuration, Poetry will create the virtual environment in the folder `user_profile/.cache/pypoetry/virtualenvs`. If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/), do not forget to add this virtual environment as your "Project Interpreter (Existing environment)".
+> Note 1: In the default configuration, Poetry will create the virtual environment in the folder `user_profile/.cache/pypoetry/virtualenvs`. If you are using [PyCharm CE](https://www.jetbrains.com/pycharm/download/), do not forget to add this virtual environment as your _"Project Interpreter (Existing environment)"_.
 >
 > Note 2: Project dependencies may vary from time to time. When switching to another commit, doing `poetry install` ensures your environment is set properly.
 
@@ -46,4 +46,4 @@ The created command line executables are listed in the `pyproject.toml`, section
 - HTML doc will be available at `./build/sphinx/html/index.html`
 
 ##### Using PyCharm
-Doc can also be built using the run configuration "sphinx html doc build".
+Doc can also be built using the run configuration _"sphinx html doc build"_.
