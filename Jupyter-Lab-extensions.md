@@ -6,5 +6,6 @@ From your terminal run:
 jupyter labextension install @jupyter-widgets/jupyterlab-manager --no-build
 jupyter labextension install ipysheet --no-build
 jupyter labextension install jupyterlab-plotly --no-build
+jupyter labextension install plotlywidget --no-build
 jupyter lab build
 ```
