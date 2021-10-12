@@ -13,4 +13,4 @@ The PyCharm commit window has several checkboxes that drive what is done before 
 
 #### Usage of Black as external tool
 Black documentation explains very well [how to have Black running inside PyCharm](https://black.readthedocs.io/en/stable/editor_integration.html#pycharm-intellij-idea).  
-**Suggestion:** Use `$PyInterpreterDirectory$/black` in the "Program" field to ensure using the installed Black in your project environment.
+**Suggestion:** Use `$PyInterpreterDirectory$/black` in the "Program" field to ensure using the installed Black from your project environment.
