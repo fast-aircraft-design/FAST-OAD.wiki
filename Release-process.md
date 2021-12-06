@@ -1,21 +1,26 @@
 This pages describes how to do a new release of FAST-OAD.
 
-Once master branch is in a state that needs to be release, following steps should be done:
+When releasing a new version, the standard process is to create a specific branch that will host the modifications in `CHANGELOG.rst`. Other minor changes may be applied (e.g. fixing typo in comments or in sphinx doc), but significant changes, especially modifications in the code, have to be put in dedicated branches and should not be in the release process.  
+An exception can apply for hot fixes: to speed up the process, the hot fix branch may be used for the release (but don't forget to update the `CHANGELOG.rst`).
+
+In any case, the branch has to be reviewed and approved before the release.
+
+For the standard process, once master branch is in a state that needs to be released, following steps should be done:
 
 1. Decide the version number. It should follow the [Semantic Versioning Specification](https://semver.org), e.g. `0.4.1-beta`, `0.5.0-alpha.2`, `1.12.5`, ...  
 This version number will be noted `XXX` from now on.
 
-1. Create a branch `release-vXXX`.
+1. Create a branch `release-vXXX` (you may do it from Github interface using the button for switching branches).
 
-1. Add a commit where `CHANGELOG.rst` is updated (just keep the same formatting as the one already used). Other minor changes may be applied (e.g. fixing typo in comments or in sphinx doc), but significant changes, especially modifications in the code, have to be put in dedicated branches and should not be in the release process.  
-An exception can apply for hot fixes. To speed up the process, the hot fix branch may be used for the release (but don't forget to update the `CHANGELOG.rst`).
+1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number (**Tag version**) and ** choose your new branch (`release-vXXX`) as the target**. Use `vXXX` as the **Release title**. In Description, you may use the "auto-generate release notes" to get the list of all merged pull requests since last release. The generated text will have to be modified to fit our usual format (see the `CHANGELOG.rst`).
 
-1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number (**Tag version**) and **choose `release-vXXX` as the target**. Use `vXXX` as the **Release title**. In Description, put at least what you wrote in the change log.  
-**Very Important**: Click on **Save Draft**, not on *Publish release*.
+   **Very Important**: Click on **Save Draft**, not on *Publish release*.
+
+1. In your release branch, add a commit where `CHANGELOG.rst` is updated (just keep the same formatting as the one already used). Please make sure the description in `CHANGELOG.rst` and in the draft release are identical.
 
 1. Create a pull request for your branch:
-   1. Title: "Release x.x.x"
-   1. Description: link to the draft release page (no need to add change notes)
+   - Title: "Release x.x.x"
+   - Description: link to the draft release page (no need to add change notes)
 
 1. Once the pull request has been approved (possibly after some amendments), do the release **in this order**:
 
