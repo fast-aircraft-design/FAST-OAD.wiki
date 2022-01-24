@@ -2,23 +2,23 @@ This page provides the basic usage of Poetry for this project.
 For more info on Poetry, have a look at the [official site](https://python-poetry.org/docs/).
 
 ***
-### 1. Installation of Poetry
+### Installation of Poetry
 Simply follow instructions of the [official doc](https://python-poetry.org/docs/#installation).
 If you have problem with the main method, the pipx method listed in alternatives should be preferred over pip to avoid unwanted dependencies in your Python environment.
 
 *Note: If you installed poetry using the Windows Powershell and are using PyCharm, you will need to restart PyCharm (not only the Terminal) to have the `poetry` command available in the PyCharm Terminal.*
 
-### 2. Installing project dependencies ####
+### Installing project dependencies ####
 
-After checkout, simply do `poetry install`
+After cloning the repository, simply do `poetry install`. This command also has to be done each time the `poetry.lock` file has been changed.
 
 
-### 3. Updating project dependencies ####
+### Updating project dependencies ####
 
 Do `poetry update`, run the tests, and if all is OK, you can commit the `poetry.lock` file.
 
 
-### 4. Adding packages to the list of needed packages
+### Adding packages to the list of needed packages
 
 * Packages needed for execution can be added with `poetry add <new_package>`.
 
@@ -31,3 +31,11 @@ These commands modify the `pyproject.toml` file and update the `poetry.lock` fil
 
 
 After completion, run the tests, and if all is OK, you can commit the `pyproject.toml` and `poetry.lock` files.
+
+### Troubleshooting
+
+In some rare case, dependency resolution might get slow or even stuck. In such case, clearing cache may greatly help:
+
+```bash
+poetry cache clear pypi --all
+```
