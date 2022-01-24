@@ -1,5 +1,7 @@
 # Topics
 
+[[Home]]
+
 ## Project setup
 - [[Development environment]]
 - [[Installing and using Poetry]]
