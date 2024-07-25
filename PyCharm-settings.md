@@ -1,5 +1,4 @@
 This page summarizes various PyCharm CE settings that are advised for the FAST-OAD project.
-### Run configurations
 ### Commit settings
 The PyCharm commit window has several checkboxes that drive what is done before commit (and even after).  
 - Of course, for pre-commit hook to work, checkbox "Run Git hooks" should be checked. This checkbox should appear and be already checked once `pre-commit install` is run.
@@ -39,4 +38,3 @@ PyCharm can add/update copyright texts. This can be done in Settings>Editor>Copy
   ```
 - Going one level up in settings (Settings>Editor>Copyright), ensure `FAST-OAD_GPL3` is selected as "Default project copyright"
 
-### Plugins
