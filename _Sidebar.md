@@ -5,7 +5,7 @@
 ## Project setup
 - [[Development environment]]
 - [[Installing and using Poetry]]
-- [[Usage of Black]]
+- [[Usage of Ruff]]
 
 ## Development process
 - [[Good practices]]
