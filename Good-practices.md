@@ -16,7 +16,8 @@ Used testing framework is [pytest](https://docs.pytest.org/en/latest/). Running 
 
 Though the coverage status can be checked locally, it is also available in [Codecov](https://app.codecov.io/gh/fast-aircraft-design/FAST-OAD).
 
-About needed code coverage, here is some [good insight](https://www.artima.com/forums/flat.jsp?forum=106&thread=204677), but 80% is a good start 😉 
+If you look for some insight about test writing, you might find it [here](http://www.agitar.com/downloads/TheWayOfTestivus.pdf)
+And here is a follow-up about [test coverage](https://www.artima.com/forums/flat.jsp?forum=106&thread=204677) (enjoy! 😉).
 
 ## Online reports
 As stated above, we use Codecov](https://app.codecov.io/gh/fast-aircraft-design/FAST-OAD) and [Codacy](https://app.codacy.com/gh/fast-aircraft-design/FAST-OAD/dashboard) to analyze test coverage and code quality.
