@@ -1,7 +1,7 @@
 This page summarizes various PyCharm CE settings that are advised for the FAST-OAD project.
 ### Run configurations
 ### Commit settings
-### Black integration
+### Ruff integration
 ### Copyright template
 PyCharm can add/update copyright texts. This can be done in Settings>Editor>Copyright>Copyright profiles:
 - click the "+" button, enter `FAST-OAD_GPL3` as name
