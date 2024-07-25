@@ -13,6 +13,10 @@ The PyCharm commit window has several checkboxes that drive what is done before 
 
 ### Ruff integration
 
+[This page](https://docs.astral.sh/ruff/editors/setup/#pycharm) instructs the 2 ways to have Ruff integrated in PyCharm.
+
+If you use the plugin, here are the recommended settings:
+
 ![image](https://github.com/user-attachments/assets/4e25085d-66d0-49f4-8c70-968d5b5d5a54)
 
 ### Copyright template
