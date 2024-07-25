@@ -16,4 +16,4 @@ The commit will also fail if Ruff-enforced coding rules are not respected.
 
 Though pre-commit is useful to ensure committed code has been ruffed (and also for automating other stuff), it is possible to get a smoother development workflow by using Ruff in the IDE, which can help to have successful commits at the first time.
 
-If you use PyCharm, you may want to give a look at these items about [[precommit settings|pycharm-settings#precommit-settings]] and [[Ruff integration|pycharm-settings#ruff-integration]].
+If you use PyCharm, you may want to have a look at these items about [[precommit settings|pycharm-settings#precommit-settings]] and [[Ruff integration|pycharm-settings#ruff-integration]].
