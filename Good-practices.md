@@ -4,7 +4,7 @@ This page aims at highlighting the main good practices that should be applied to
 ## Code
 ### Python coding rules
 For **coding style**, [PEP8](https://www.python.org/dev/peps/pep-0008/) should be applied as much as possible. The exception is that we authorize line length up to 100 characters.  
-Code formatting is enforced with [[Black |usage-of-black]].  
+Code formatting is enforced with [[Ruff|usage-of-ruff]]. So is coding style (partly).
 Code quality is checked with [Codacy](https://app.codacy.com/gh/fast-aircraft-design/FAST-OAD/dashboard). A report will be generated for each pull request, but can also be asked for any branch.
 
 Usage of [type hints](https://docs.python.org/3/library/typing.html) is strongly advised.
