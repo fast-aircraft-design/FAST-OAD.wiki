@@ -4,7 +4,7 @@ The GitHub test workflow uses Ruff to check coding rules and formatting, and to 
 
 To help enforce these formatting and coding rules, and having the diagnosis as soon as possible, it is highly recommended to automate the usage of Ruff in 2 ways: 
 
-- Usage of [pre-commit](https://pre-commit.com/), as instructed [here](https://github.com/fast-aircraft-design/FAST-OAD/wiki/Development-environment#setting-up-your-development-environment).
+- Usage of [pre-commit](https://pre-commit.com/), as instructed [[here|Development-environment#setting-up-your-development-environment]].
 - Integration of Ruff [in your IDE](https://docs.astral.sh/ruff/editors/setup/).
 
 ### About pre-commit
