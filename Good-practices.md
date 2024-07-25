@@ -28,7 +28,7 @@ As stated above, we use Codecov](https://app.codecov.io/gh/fast-aircraft-design/
 ### Code quality
 [Codacy](https://app.codacy.com/gh/fast-aircraft-design/FAST-OAD/dashboard) does not check branches, unless explicitly asked. In that case, each commit will be analyzed separately. But when a pull request is created, Codacy analyzes the impact of the whole branch, which is easier to deal with. Therefore, a good way to have Codacy report is by creating a draft pull request. This can be done even before a branch is considered finished. The only drawback is that GitHub sends notifications about any pushed change in a pull request, draft or not, but it is acceptable. 
 
-*As any linting tool, Codacy can be sometime be wrong. In that case, the developer should simply ignore the advice. If the reviewer agrees, he will tell Codacy to ignore the corresponding problem, and trigger a new analysis so that Codacy shows a green flag.*
+*As any linting tool, Codacy can sometimes be be wrong. In that case, the developer should simply ignore the advice. If the reviewer agrees, he will tell Codacy to ignore the corresponding problem, and trigger a new analysis so that Codacy shows a green flag.*
 
 
 ## Git workflow
