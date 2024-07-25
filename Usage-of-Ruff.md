@@ -14,10 +14,6 @@ Then, each time a Python file will be committed, Ruff will format it in an extre
 
 The commit will also fail if Ruff-enforced coding rules are not respected.
 
-Though pre-commit is useful to ensure committed code has been ruffed (and also for automating other stuff), it is possible to get a smoother development workflow by using Ruff in the IDE, which can help to have successful commits at the first time. 
+Though pre-commit is useful to ensure committed code has been ruffed (and also for automating other stuff), it is possible to get a smoother development workflow by using Ruff in the IDE, which can help to have successful commits at the first time.
 
-#### Interacting with pre-commit hook in PyCharm
-The PyCharm commit window has several checkboxes that drive what is done before commit (and even after).  
-- Of course, for pre-commit hook to work, checkbox "Run Git hooks" should be checked. This checkbox should appear and be already checked once `pre-commit install` is run.
-- But an important thing is that **the checkbox "Reformat code" should be deactivated**. If you use the Ruff plugin and make so it is used in place of the PyCharm reformat, it will only do the job twice (in PyCharm commit checks and in pre-commit). In other cases, PyCharm may modify Python files in a way that does not match Ruff's way, then the pre-commit hook would run Ruff, that would format again the files, and the commit may be continuously stopped. 
-- Checkboxes "Rearrange code" and "Cleanup" should not do any harm on Python files (AFAIU), so having them checked or not should not matter.
+If you use PyCharm, you may want to give a look at this page about [[Ruff integration|pycharm-settings#ruff-integration]].
