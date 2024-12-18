@@ -7,6 +7,8 @@ To help enforce these formatting and coding rules, and having the diagnosis as s
 - Usage of [pre-commit](https://pre-commit.com/), as instructed [[here|Development-environment#setting-up-your-development-environment]].
 - Integration of Ruff [in your IDE](https://docs.astral.sh/ruff/editors/setup/).
 
+**Important**: this project actually uses the default options of Ruff at a fixed version (0.6.9) to enforce compatibility. The only non-default rule used by the project is the line length parameter is set to 100 instead of 88.
+
 ### About pre-commit
 To activate it, once dependencies are synchronized, `pre-commit install` should be run in a terminal.
 
@@ -17,3 +19,17 @@ The commit will also fail if Ruff-enforced coding rules are not respected.
 Though pre-commit is useful to ensure committed code has been ruffed (and also for automating other stuff), it is possible to get a smoother development workflow by using Ruff in the IDE, which can help to have successful commits at the first time.
 
 If you use PyCharm, you may want to take a look at these items about [[precommit settings|pycharm-settings#precommit-settings]] and [[Ruff integration|pycharm-settings#ruff-integration]].
+
+If you prefer to work on VS Code instead, you should install the official [pre-commit](https://marketplace.visualstudio.com/items?itemName=elagil.pre-commit-helper) and [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) extensions. The ruff setup to perform format on save can be enabled by adding that snippet into your workspace settings file:
+```
+{
+"[python]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        }
+    },
+"ruff.lineLength": 100,
+}
+```
