@@ -7,7 +7,7 @@ To help enforce these formatting and coding rules, and having the diagnosis as s
 - Usage of [pre-commit](https://pre-commit.com/), as instructed [[here|Development-environment#setting-up-your-development-environment]].
 - Integration of Ruff [in your IDE](https://docs.astral.sh/ruff/editors/setup/).
 
-**Important**: this project actually uses the default options of Ruff at a fixed version (0.6.9) to enforce compatibility. The only non-default rule used by the project is the line length parameter is set to 100 instead of 88.
+**Important**: this project actually uses the default options of Ruff at a fixed version to enforce compatibility. The only non-default rule used by the project is the line length parameter. Have a look at the `pyproject.toml` to see the settings that are currently used.
 
 ### About pre-commit
 To activate it, once dependencies are synchronized, `pre-commit install` should be run in a terminal.
@@ -30,6 +30,5 @@ If you prefer to work on VS Code instead, you should install the official [pre-c
             "source.organizeImports": "explicit"
         }
     },
-"ruff.lineLength": 100,
 }
 ```
