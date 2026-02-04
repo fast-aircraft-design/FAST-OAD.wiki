@@ -2,7 +2,7 @@ Here are important information for any contributor to the project:
 
 ***
 ### Setting up your development environment:
-1. Install [Python 3.9](https://www.python.org/downloads/) or higher (3.12 recommended)
+1. Install [Python 3.10](https://www.python.org/downloads/) or higher (3.14 recommended)
 1.  Install the dependency and package management tool [Poetry](https://python-poetry.org/docs/) and/or have a look at our [[dedicated wiki page|Installing-and-using-Poetry]]
 1. [Clone](https://help.github.com/en/articles/cloning-a-repository) the Github repository
 1. Being at root of the project folder, do `poetry install` to create a virtual environment (see note 1 below) and install all required packages
@@ -44,6 +44,8 @@ The created command line executables are listed in the `pyproject.toml`, section
 ### Building documentation
 - In a terminal, being in `docs` folder, run `make html`
 - HTML doc will be available at `./build/sphinx/html/index.html`
+
+Alternatively you can run `poetry run sphinx-build -b html docs docs/_build/html`
 
 ##### Using PyCharm
 Doc can also be built using the run configuration _"sphinx html doc build"_ or _"sphinx-build -b html docs build"_.
