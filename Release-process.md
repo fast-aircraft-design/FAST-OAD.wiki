@@ -16,7 +16,7 @@ This version number will be noted `XXX` from now on.
 
    **Very Important**: Click on **Save Draft**, not on *Publish release*.
 
-1. In your release branch, add a commit where `CHANGELOG.rst` is updated (just keep the same formatting as the one already used). Please make sure the description in `CHANGELOG.rst` and in the draft release are identical. In this commit update also the version of your package in your `pyproject.toml` file to the same version of the release.
+1. In your release branch, add a commit where `CHANGELOG.rst` is updated (just keep the same formatting as the one already used). Please make sure the description in `CHANGELOG.rst` and in the draft release are identical. In this commit update also the version of your package in your `pyproject.toml` file to the same version of the release `vXXX`.
 
 1. Create a pull request for your branch:
    - Title: "Release x.x.x"
