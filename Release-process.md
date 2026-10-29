@@ -12,7 +12,7 @@ This version number will be noted `XXX` from now on.
 
 1. Create a branch `release-vXXX` (you may do it from Github interface using the button for switching branches).
 
-1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number (**Tag version**) and ** choose your new branch (`release-vXXX`) as the target**. Use `vXXX` as the **Release title**. In Description, you may use the "auto-generate release notes" to get the list of all merged pull requests since last release. The generated text will have to be modified to fit our usual format (see the `CHANGELOG.rst`).
+1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number (**Tag version**) and **choose your new branch (`release-vXXX`) as the target**. Use `vXXX` as the **Release title**. In Description, you may use the "auto-generate release notes" to get the list of all merged pull requests since last release. The generated text will have to be modified to fit our usual format (see the `CHANGELOG.rst`).
 
    **Very Important**: Click on **Save Draft**, not on *Publish release*.
 
