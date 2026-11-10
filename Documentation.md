@@ -12,7 +12,7 @@ Doc can also be built using the run configuration _"sphinx html doc build"_ or _
 
 ### Building online documentation
 
-The documentation is built automatically at each release.
+The online documentation is built automatically at each release.
 
 For branch specific documentation, it has to be built manually from readthedocs app. You need an account for that.
 
