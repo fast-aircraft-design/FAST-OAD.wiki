@@ -41,11 +41,3 @@ Scripts are made available as soon as `poetry install` has been run.
 The created command line executables are listed in the `pyproject.toml`, section `[tool.poetry.scripts]`
 
 ***
-### Building documentation
-- In a terminal, being in `docs` folder, run `make html`
-- HTML doc will be available at `./build/sphinx/html/index.html`
-
-Alternatively you can run `poetry run sphinx-build -b html docs docs/_build/html`
-
-##### Using PyCharm
-Doc can also be built using the run configuration _"sphinx html doc build"_ or _"sphinx-build -b html docs build"_.
