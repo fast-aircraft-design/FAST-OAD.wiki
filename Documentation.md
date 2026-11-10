@@ -10,7 +10,7 @@ Alternatively, in a terminal being at the root of the project, you can run `poet
 ##### Using PyCharm
 Doc can also be built using the run configuration _"sphinx html doc build"_ or _"sphinx-build -b html docs build"_.
 
-### Building documentation online documentation
+### Building online documentation
 
 The documentation is built automatically at each release.
 
