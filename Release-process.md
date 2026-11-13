@@ -12,11 +12,13 @@ This version number will be noted `XXX` from now on.
 
 1. Create a branch `release-vXXX` (you may do it from Github interface using the button for switching branches).
 
-1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number (**Tag version**) and **choose your new branch (`release-vXXX`) as the target**. Use `vXXX` as the **Release title**. In Description, you may use the "auto-generate release notes" to get the list of all merged pull requests since last release. The generated text will have to be modified to fit our usual format (see the `CHANGELOG.rst`).
+1. [Draft](https://github.com/fast-aircraft-design/FAST-OAD/releases/new) a release in GitHub. Provide `vXXX` as the version number (**Tag version**) and **choose your new branch (`release-vXXX`) as the target**. Use `vXXX` as the **Release title**. In Description, you may use the "auto-generate release notes" to get the list of all merged pull requests since last release. The generated text will have to be modified to fit our usual format (see the precedent releases [here](https://github.com/fast-aircraft-design/FAST-OAD/releases)).
 
    **Very Important**: Click on **Save Draft**, not on *Publish release*.
 
-1. In your release branch, add a commit where `CHANGELOG.rst` is updated (just keep the same formatting as the one already used). Please make sure the description in `CHANGELOG.rst` and in the draft release are identical. **In this commit update also the version of your package** in your `pyproject.toml` file to the same version of the release `vXXX`.
+1. In your release branch, add a commit where `CHANGELOG.rst` is updated (just keep the same formatting as the one of FAST-OAD-core, see [here](https://github.com/fast-aircraft-design/FAST-OAD/blob/master/CHANGELOG.rst)). Please make sure that the order of the commits in `CHANGELOG.rst` and in the draft release is identical. _The format is slightly different compared to the one used in the Github release page!_
+
+1. **In this commit update also the version of your package** in your `pyproject.toml` file to the same version of the release `vXXX`.
 
 1. Create a pull request for your branch:
    - Title: "Release x.x.x"
